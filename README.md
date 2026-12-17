@@ -39,6 +39,8 @@ The system is orchestrated as a stateful directed graph (LangGraph StateGraph) w
 
 ![Architecture Diagram](./architecture.svg)
 
+
+
 🔄 4. Workflow Explanation
 
 1. Input Validation & PII Masking: When a user submits a query, the Input Guardrail masks sensitive identifiers (VIN, Plate Number, National ID, Phone, IBAN) via regex rules and blocks prompt injection attacks or non-automotive requests.
@@ -48,7 +50,6 @@ The system is orchestrated as a stateful directed graph (LangGraph StateGraph) w
 
 
 🤖 5. Agents and Their Roles
-
 
 Agent	Role & Responsibility
 1. Input & Privacy Guardrail Agent
@@ -75,8 +76,8 @@ Agent	Role & Responsibility
 • Frontend & Cloud Deployment: Gradio (Bilingual RTL/LTR dynamic UI) hosted on Hugging Face Spaces
 
 
-⚙️ 7. Installation and Setup Instructions
 
+⚙️ 7. Installation and Setup Instructions
 
 Prerequisites
 
