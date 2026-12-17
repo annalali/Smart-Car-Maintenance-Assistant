@@ -1,19 +1,14 @@
-<img width="759" height="820" alt="diagram" src="https://github.com/user-attachments/assets/7dec3a6e-bfcf-45bb-bd78-5cac00fe2b0d" /># Smart-Car-Maintenance-Assistant
-Multi-Agent AI Car Maintenance Assistant with Cross-Lingual RAG &amp; Security Guardrails
-
-<div align="right">
-
 🌐 **Language / اللغة:** **English** | [العربية (Arabic)](./README_AR.md)
 
-</div>
+---
 
 # 🚗 Haval Jolion 2023 Smart Maintenance Assistant
 ### Multi-Agent AI System with Cross-Lingual RAG & End-to-End Security Guardrails
 
-[![Live Demo](https://shields.io🤗%20Hugging%20Face-Live%20Demo-blue)](https://huggingface.co)
-[![Framework](https://shields.io)](https://github.com)
-[![Vector DB](https://shields.io)](https://trychroma.com)
-[![LLM](https://shields.io)](https://groq.com)
+* **🚀 Live Cloud Demo:** [Try on Hugging Face Spaces](https://huggingface.co)
+* **⚙️ Orchestration:** LangGraph (`StateGraph`)
+* **📚 Vector Database:** ChromaDB + Sentence-Transformers
+* **🧠 LLM & Search:** Groq API (`openai/gpt-oss-120b`) + Tavily Web Search
 
 ---
 
@@ -30,21 +25,18 @@ Multi-Agent AI Car Maintenance Assistant with Cross-Lingual RAG &amp; Security G
 ## 📂 2. Project Structure
 
 ```text
-haval-jolion-ai-assistant/
-├── app.py                  # Main application: LangGraph multi-agent workflow, RAG, Security & Gradio UI
-├── requirements.txt        # Python dependencies
-├── jolion_manual.pdf       # Official Haval Jolion Owner's Manual (ingested via PyPDF)
-├── security_flow.png       # Visual diagram of the AI Agent security pipeline
-├── README.md               # Project documentation (English)
-└── README_AR.md            # Project documentation (Arabic / العربية)
+Smart-Car-Maintenance-Assistant/
+├── IntelligentMaintenanceAssistant.ipynb  # Complete Google Colab notebook (step-by-step development)
+├── app.py                                 # Production application: LangGraph agents, RAG, Security & Gradio UI
+├── requirements.txt                       # Python dependencies
+├── README.md                              # Project documentation (English)
+└── README_AR.md                           # Project documentation (Arabic / العربية)
 
 
-## 🏗️ 3. Architecture Diagram
+🏗️ 3. Architecture Diagram
 
-The system is orchestrated as a stateful directed graph (**LangGraph `StateGraph`**) with two conditional decision points (`route_after_guardrail` and `route_after_triage`):
-
-![Architecture Diagram](https://github.com...)
-
+The system is orchestrated as a stateful directed graph (LangGraph StateGraph) with two conditional decision points (route_after_guardrail and route_after_triage):
+![Architecture Diagram](./architecture.svg)
 
 
 🔄 4. Workflow Explanation
