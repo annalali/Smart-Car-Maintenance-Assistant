@@ -37,7 +37,7 @@ Smart-Car-Maintenance-Assistant/
 
 The system is orchestrated as a stateful directed graph (LangGraph StateGraph) with two conditional decision points (route_after_guardrail and route_after_triage):
 
-<img width="759" height="820" alt="architecture" src="https://github.com/user-attachments/assets/cc4626fc-4635-4b1a-b421-83b5f3679760" />
+![Architecture Diagram](./architecture.svg)
 
 🔄 4. Workflow Explanation
 
@@ -103,7 +103,7 @@ export TAVILY_API_KEY="your_tavily_api_key_here"
 
 🚀 8. How to Run the Project
 
-### Option A: Live Cloud Demo (Recommended)
+### Option A: Live Cloud Demo 
 Access the deployed application directly in full-screen mode:
 👉 **Direct App URL:** [https://hf.space](https://hf.space)  
 👉 **Hugging Face Space Page:** [https://huggingface.co](https://huggingface.co)
