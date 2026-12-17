@@ -9,10 +9,10 @@
 # 🚗 مساعد صيانة هافال جوليان 2023 الذكي
 ### نظام وكلاء ذكاء اصطناعي متعدد مع بحث ثنائي اللغة (Cross-Lingual RAG) وحواجز أمان متكاملة
 
-[![Live Demo](https://shields.io🤗%20Hugging%20Face-الديمو%20المباشر-blue)](https://huggingface.co)
-[![Framework](https://shields.io)](https://github.com)
-[![Vector DB](https://shields.io)](https://trychroma.com)
-[![LLM](https://shields.io)](https://groq.com)
+* **🚀 Live Cloud Demo:** [Open Full-Screen App (Direct URL)](https://hf.space) | [Hugging Face Space](https://huggingface.co)
+* **⚙️ Orchestration:** LangGraph (`StateGraph`)
+* **📚 Vector Database:** ChromaDB + Sentence-Transformers
+* **🧠 LLM & Search:** Groq API (`openai/gpt-oss-120b`) + Tavily Web Search
 
 ---
 
@@ -151,11 +151,10 @@ export TAVILY_API_KEY="your_tavily_api_key_here"
 
 🚀 8. طريقة تشغيل المشروع (How to Run)
 
-
-الخيار الأول: الديمو السحابي الدائم (موصى به)
-
-جرّب التطبيق مباشرة عبر رابط Hugging Face Spaces:
-👉 huggingface.co
+### الخيار أ: عرض تجريبي مباشر عبر السحابة 
+يمكنك الوصول إلى التطبيق المُنشَر مباشرةً في وضع ملء الشاشة:
+👉 **رابط التطبيق المباشر:** [https://hf.space](https://hf.space)
+👉 **صفحة التطبيق على منصة Hugging Face:** [https://huggingface.co](https://huggingface.co)
 
 الخيار الثاني: التشغيل على جهازك المحلي
 
