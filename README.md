@@ -5,7 +5,7 @@
 # 🚗 Haval Jolion 2023 Smart Maintenance Assistant
 ### Multi-Agent AI System with Cross-Lingual RAG & End-to-End Security Guardrails
 
-* **🚀 Live Cloud Demo:** [Open Full-Screen App (Direct URL)](https://hf.space) | [Hugging Face Space](https://huggingface.co)
+* **🚀 Live Cloud Demo:** [Open Full-Screen App (Direct URL)](https://annalali6969-haval-jolion-ai-assistant.hf.space/) | [Hugging Face Space](https://huggingface.co)
 * **⚙️ Orchestration:** LangGraph (`StateGraph`)
 * **📚 Vector Database:** ChromaDB + Sentence-Transformers
 * **🧠 LLM & Search:** Groq API (`openai/gpt-oss-120b`) + Tavily Web Search
