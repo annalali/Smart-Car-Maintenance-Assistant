@@ -131,6 +131,8 @@ Open http://127.0.0.1:7860 in your browser. Use the top language toggle to switc
 • Multi-Vehicle Support: Expand the vector knowledge base to support additional vehicle makes and models with user-specific profiles.
 
 SDAIA Academy: https://github.com/SDAIAAcademy
+https://github.com/SDAIAAcademy
+
 
 
 
