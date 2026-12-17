@@ -31,7 +31,7 @@ Smart-Car-Maintenance-Assistant/
 ├── requirements.txt                       # Python dependencies
 ├── README.md                              # Project documentation (English)
 └── README_AR.md                           # Project documentation (Arabic / العربية)
-
+```
 
 🏗️ 3. Architecture Diagram
 
