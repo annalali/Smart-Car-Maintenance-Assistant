@@ -39,47 +39,12 @@ haval-jolion-ai-assistant/
 └── README_AR.md            # Project documentation (Arabic / العربية)
 
 
+## 🏗️ 3. Architecture Diagram
 
-🏗️ 3. Architecture Diagram
+The system is orchestrated as a stateful directed graph (**LangGraph `StateGraph`**) with two conditional decision points (`route_after_guardrail` and `route_after_triage`):
 
-The system is orchestrated as a stateful directed graph (LangGraph StateGraph) with two conditional decision points (route_after_guardrail and route_after_triage):
+![Architecture Diagram](https://github.com...)
 
-                         [ 👤 User Query (Arabic / English) ]
-                                         │
-                                         ▼
-                        ┌─────────────────────────────────┐
-                        │  1. Input & Privacy Guardrail   │ ──❌ (Prompt Injection / Out-of-Scope)
-                        │ (PII Masking + Threat Detection)│ ──────────► [ 🚫 Block & Audit Log ]
-                        └─────────────────────────────────┘
-                                         │ ✅ Valid Automotive Query
-                                         ▼
-                        ┌─────────────────────────────────┐
-                        │  2. Cross-Lingual RAG & Search  │ ◄──► [ 📚 ChromaDB (Manual + Schedule) ]
-                        │ (Query Translation + History)   │ ◄──► [ 🧾 Real Service Invoices (JSON) ]
-                        └─────────────────────────────────┘ ◄──► [ 🌐 Tavily Live Web Search ]
-                                         │
-                                         ▼
-                        ┌─────────────────────────────────┐
-                        │   3. Safety & Triage Agent      │
-                        │    (Mechanical Risk Decision)   │
-                        └─────────────────────────────────┘
-                                   ╱            ╲
-                   ✅ Low-Risk (DIY)            ⚠️ High-Risk / Recurring (WORKSHOP)
-                                 ╱                ╲
-                                ▼                  ▼
-              ┌──────────────────────────┐  ┌──────────────────────────┐
-              │    4A. DIY Repair Agent  │  │  4B. Workshop Referral   │
-              │ (Step-by-Step Fix & Cost)│  │ (Safety Alert + Tech Card│
-              └──────────────────────────┘  └──────────────────────────┘
-                                 ╲                ╱
-                                  ▼              ▼
-                        ┌─────────────────────────────────┐
-                        │   5. Output Sanitization Agent  │
-                        │ (Final PII Check + Audit Logger)│
-                        └─────────────────────────────────┘
-                                         │
-                                         ▼
-                        [ 💬 Bilingual Response + Execution Metrics ]
 
 
 🔄 4. Workflow Explanation
