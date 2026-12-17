@@ -5,7 +5,7 @@
 # 🚗 Haval Jolion 2023 Smart Maintenance Assistant
 ### Multi-Agent AI System with Cross-Lingual RAG & End-to-End Security Guardrails
 
-* **🚀 Live Cloud Demo:** [Try on Hugging Face Spaces](https://huggingface.co)
+* **🚀 Live Cloud Demo:** [Open Full-Screen App (Direct URL)](https://hf.space) | [Hugging Face Space](https://huggingface.co)
 * **⚙️ Orchestration:** LangGraph (`StateGraph`)
 * **📚 Vector Database:** ChromaDB + Sentence-Transformers
 * **🧠 LLM & Search:** Groq API (`openai/gpt-oss-120b`) + Tavily Web Search
@@ -103,11 +103,11 @@ export TAVILY_API_KEY="your_tavily_api_key_here"
 
 🚀 8. How to Run the Project
 
+### Option A: Live Cloud Demo (Recommended)
+Access the deployed application directly in full-screen mode:
+👉 **Direct App URL:** [https://hf.space](https://hf.space)  
+👉 **Hugging Face Space Page:** [https://huggingface.co](https://huggingface.co)
 
-Option A: Live Cloud Demo (Recommended)
-
-Access the deployed application directly on Hugging Face Spaces:
-👉 huggingface.co
 
 Option B: Run Locally
 python app.py
