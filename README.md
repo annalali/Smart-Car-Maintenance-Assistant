@@ -37,8 +37,8 @@ Smart-Car-Maintenance-Assistant/
 
 The system is orchestrated as a stateful directed graph (LangGraph StateGraph) with two conditional decision points (route_after_guardrail and route_after_triage):
 
-![Architecture Diagram](./architecture.svg)
-
+(<img width="759" height="820" alt="architecture" src="https://github.com/user-attachments/assets/cc4626fc-4635-4b1a-b421-83b5f3679760" />
+)
 
 🔄 4. Workflow Explanation
 
